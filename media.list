@@ -1,5 +1,4 @@
 payload:
-  - '+.amazonvideo.com'
   - '+.crunchyroll.com'
   - '+.disney-plus.net'
   - '+.disney.com'
@@ -37,8 +36,6 @@ payload:
   - '+.nflxsearch.net'
   - '+.nflxso.net'
   - '+.nflxvideo.net'
-  - '+.primevideo.com'
-  - '+.pv-cdn.net'
   - '+.scdn.co'
   - '+.spotify.com'
   - '+.spotifycdn.com'
