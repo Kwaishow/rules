@@ -1,4 +1,5 @@
 payload:
+  - 'DOMAIN-SUFFIX,playhubconnect.com'
   - 'DOMAIN-SUFFIX,ezvizpj.com'
   - 'DOMAIN-SUFFIX,telega.one'
   - 'DOMAIN,1130867761-doradztwo.storage.googleapis.com'
