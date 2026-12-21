@@ -713,6 +713,7 @@ payload:
   - 'k8s1-event-tracker-sg.lb.indexww.com'
   - 'ka-f.fontawesome.com'
   - '+.kcbebank.com'
+  - 'kendo.cdn.telerik.com'
   - 'kepigame.com'
   - 'kit.fontawesome.com'
   - '+.kochava.com'
